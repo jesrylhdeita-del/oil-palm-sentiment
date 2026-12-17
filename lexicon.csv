@@ -1,0 +1,141 @@
+term,weight,meaning,category
+mapuslanon,1,useful,Positive word
+useful,1,useful,Positive word
+gamit kaayo,1,very useful,Positive word
+tabang,1,help / assistance,Positive word
+nakatabang,1,has helped,Positive word
+makatabang,1,can help,Positive word
+natabangan,1,was helped,Positive word
+ikatabang,1,help,Positive word
+dako,1,big / great,Positive word
+maayo,1,good,Positive word
+nindot,1,nice,Positive word
+goods,1,good (slang),Positive word
+ok kaayo,1,very okay,Positive word
+salamat,1,thanks,Positive word
+pasalamat,1,gratitude,Positive word
+mapasalamaton,1,grateful,Positive word
+magpasalamat,1,be thankful,Positive word
+nagpasalamat,1,thankful,Positive word
+malipayon,1,happy,Positive word
+nalipay,1,was happy,Positive word
+excited,1,excited,Positive word
+satisfied,1,satisfied,Positive word
+kontento,1,content,Positive word
+dali,1,easy / fast,Positive word
+dalian,1,easy,Positive word
+sayon,1,easy,Positive word
+sayun,1,easy,Positive word
+hapsay,1,orderly / smooth,Positive word
+paspas,1,fast,Positive word
+klaro,1,clear,Positive word
+simple,1,simple,Positive word
+convenient,1,convenient,Positive word
+benepisyo,1,benefit,Positive word
+benipisyo,1,benefit,Positive word
+binipisyo,1,benefit,Positive word
+binepisyo,1,benefit,Positive word
+kaayohan,1,welfare / benefit,Positive word
+malampuson,1,successful,Positive word
+pagpauswag,1,improvement,Positive word
+improvement,1,improvement,Positive word
+makakat-on,1,able to learn,Positive word
+makakat,1,able to learn,Positive word
+madako,1,increase,Positive word
+ma comply,1,can comply,Positive word
+gi explain,1,was explained,Positive word
+mo assist,1,will assist,Positive word
+pag assist,1,assistance from staff,Positive word
+dili na maka gasto,2,no longer spend much,Positive phrase
+dili na kinahanglan maka gasto,2,no longer need to spend,Positive phrase
+maka less,1,lessens (costs),Positive phrase
+makaless,1,lessens (costs),Positive phrase
+dili nami mopalit,1,we no longer buy,Positive phrase
+dili nami mo palit,1,we no longer buy,Positive phrase
+lisod,-1,difficult,Negative word
+lisud,-1,difficult,Negative word
+kalisod,-1,difficulty,Negative word
+kalisud,-1,difficulty,Negative word
+dugay,-2,slow / long,Negative word
+madugay,-1,takes long,Negative word
+hulat,-1,wait,Negative word
+maghulat,-1,to wait,Negative word
+langay,-1,delay,Negative word
+delayed,-1,delayed,Negative word
+layo,-1,far,Negative word
+kainit,-1,the heat,Negative word
+pila,-1,queue,Negative word
+pagpila,-1,queuing,Negative word
+magpila,-1,to queue,Negative word
+linya,-1,line / queue,Negative word
+kulang,-1,lacking / insufficient,Negative word
+gamay,-1,small / little,Negative word
+hasol,-1,hassle,Negative word
+challenge,-1,challenge,Negative word
+challenges,-1,challenges,Negative word
+concerns,-1,concerns,Negative word
+libog,-1,confused,Negative word
+daghan proseso,-1,too many processes,Negative phrase
+daghan pang kinahanglan,-1,many more requirements,Negative phrase
+daghang requirements,-1,many requirements,Negative phrase
+daghan nga follow,-1,many follow-ups,Negative phrase
+naay mga steps,-1,there are (long) steps,Negative phrase
+kinahanglan pa,-1,still needs more,Negative phrase
+naa pay,-1,there is still (something lacking),Negative phrase
+ubang kinahanglanon,-1,other unmet needs,Negative phrase
+pwede ma,-1,can still be improved,Negative phrase
+walay klaro,-2,nothing clear,Negative phrase
+di klaro,-2,not clear,Negative phrase
+walay insaktong,-2,no proper (benefit),Negative phrase
+ma update,-1,(rarely) updated,Negative phrase
+dili dayon,-1,not immediately,Negative phrase
+dili sayon,-2,not easy,Negative phrase
+dili kaayo siya worth,-2,not really worth it,Negative phrase
+dili ko updated,-1,I'm not updated,Negative phrase
+dili mi kaayo updated,-1,we're not updated,Negative phrase
+dili ko satisfied,-2,not satisfied,Negative phrase
+dili ko kaayo kontento,-2,not very content,Negative phrase
+dili pirmi,-1,not always,Negative phrase
+layo ra kaayo sa expectation,-1,far from expectation,Negative phrase
+kung asa ibaligya,-1,where to sell the produce,Negative phrase
+taas,-1,long (wait/line),Negative word
+wala koy nadawat,-2,I received nothing,Not received
+wala mi nadawat,-2,we received nothing,Not received
+wala mi nadawatan,-2,we received nothing,Not received
+wala pa gyud koy nadawatan,-2,haven't received anything yet,Not received
+wala pakoy nadawat,-2,haven't received yet,Not received
+wala pakoy nadawatan,-2,haven't received yet,Not received
+wala pako kadawat,-2,haven't received yet,Not received
+wala pako ka dawat,-2,haven't received yet,Not received
+wala pako nadawatan,-2,haven't received yet,Not received
+wala me kadawat,-2,we never received,Not received
+walay support,-2,no support received,Not received
+wala mi kasinati ug suporta,-2,we never got support,Not received
+wala man koy nadawatan,-2,I received nothing,Not received
+dili lisod,2,not difficult,Negation override
+dili ra lisod,2,not difficult,Negation override
+dili sya lisud,2,not difficult,Negation override
+dili man kaayo lisod,2,not so difficult,Negation override
+wala rakoy dako nga kalisod,2,no big difficulty,Negation override
+wala ra kaayoy lisod,2,hardly any difficulty,Negation override
+wala ako nakasinati ug kalisod,2,experienced no difficulty,Negation override
+wala ako makasinati ug kalisod,2,experienced no difficulty,Negation override
+kasinati ug kalisod,2,(no) difficulty experienced,Negation override
+sinati og kalisud,2,(no) difficulty experienced,Negation override
+kasinati og kalisud,2,(no) difficulty experienced,Negation override
+walay kalisudang,2,no difficulties,Negation override
+wala rami nag lisud,2,we had no difficulty,Negation override
+wala kaayo problema,1,hardly any problem,Negation override
+wala koy experience,0,no experience,No opinion
+wala kaayo koy experience,0,not much experience,No opinion
+wala sab koy experience,0,no experience either,No opinion
+wala koy masulti,0,nothing to say,No opinion
+wala kaayo koy masulti,0,nothing much to say,No opinion
+wala kaayo koy opinion,0,no opinion,No opinion
+wala koy maingon,0,nothing to say,No opinion
+no comment,0,no comment,No opinion
+wala pakoy nasinati,0,not experienced yet,No opinion
+wala pakoy specific,0,nothing specific yet,No opinion
+tama tama lang,-1,just so-so,Hedge
+maybe satisfied,-1,maybe satisfied,Hedge
+ok ra ang nadawat,0,received aid is just okay,Hedge
