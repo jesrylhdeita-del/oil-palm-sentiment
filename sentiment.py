@@ -123,11 +123,14 @@ def assign_aspect(text, aspect_rows):
 
 
 def score_responses(responses, model, aspect_rows):
-    """One output row per answer: 99 respondents x 2 questions = 198 rows."""
+    """One output row per answer: 99 respondents x 2 questions = 198 rows.
+    Blank (unanswered) questions are skipped."""
     out = []
     for r in responses:
         for q in ("q1", "q2"):
             text = r[f"{q}_response"]
+            if not text.strip():
+                continue
             compound, sentiment, rule = model.analyse(text)
             out.append({
                 "respondent_id": r["respondent_id"],
@@ -160,7 +163,9 @@ def evaluate(actual, predicted):
         f1 = 2 * precision * recall / (precision + recall) if precision + recall else 0.0
         per_class[c] = {"precision": precision, "recall": recall, "f1": f1, "support": tp + fn}
     accuracy = sum(matrix[c][c] for c in LABELS) / len(actual)
-    macro = {m: sum(per_class[c][m] for c in LABELS) / len(LABELS) for m in ("precision", "recall", "f1")}
+    # Macro average over the classes that occur (as manual label or prediction), as scikit-learn does.
+    present = [c for c in LABELS if per_class[c]["support"] or any(matrix[a][c] for a in LABELS)]
+    macro = {m: sum(per_class[c][m] for c in present) / len(present) for m in ("precision", "recall", "f1")}
     return {"matrix": matrix, "per_class": per_class, "accuracy": accuracy, "macro": macro}
 
 
